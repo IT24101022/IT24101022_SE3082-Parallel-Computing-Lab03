@@ -1,0 +1,6 @@
+Code Output:
+
+Total Samples             : 10000000
+Points Inside Circle      : 7853869
+Final Estimation of Pi    : 3.141548
+Calculation Time (tcalc)  : 56.498 ms
